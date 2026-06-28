@@ -1,4 +1,6 @@
 require('dotenv').config();
+const http = require('http');
+http.createServer((req, res) => res.end('Vanguard is running!')).listen(process.env.PORT || 3000);
 const TelegramBot = require('node-telegram-bot-api').default || require('node-telegram-bot-api');
 const { createClient } = require('@supabase/supabase-js');
 
